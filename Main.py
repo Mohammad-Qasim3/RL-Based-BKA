@@ -1,26 +1,12 @@
-#import sys
-#import os
 import matplotlib.pyplot as plt
 import matplotlib.font_manager as fm
 import numpy as np
 import random
 import statistics
-#from time import *
-#import tracemalloc
-
-#from CONFIG.config import *
-#from UTIL.logger import Logger
 from COMPONENT.application import Application
 from service.applicationservice import ApplicationService
 from system.computingsystem import ComputingSystem
 from UTIL.genericutils import readfile
-
-#from UTIL.genericutils import print_list
-#from SCHEDULER.task.heftscheduler import HeftScheduler
-#from SCHEDULER.task.geneticscheduler import GeneticScheduler
-#from SCHEDULER.task.Evolutionscheduler import EvolutionScheduler
-#from SCHEDULER.task.wolfscheduler import wolfScheduler
-#from datetime import datetime
 from Makespan import Objectives
 from BKA_Q import BKA_Q
 from BKA import BKA
